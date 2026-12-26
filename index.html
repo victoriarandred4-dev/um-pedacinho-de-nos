@@ -1,45 +1,31 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap');
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Um pedacinho de nós 💜</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
   background: linear-gradient(145deg, #170d29, #38204f, #211333);
   color: #fff7ff;
   text-align: center;
-  min-height: 100vh;
-}
-
-h1, h2 {
-  font-family: 'Bodoni Moda', serif;
-  font-weight: 800;
-  color: #f2d8ff;
-  letter-spacing: 1px;
-}
-
-h1 {
-  font-size: 2.5rem;
-}
-
-h2 {
-  font-size: 1.9rem;
-}
-
-p {
   font-family: 'Poppins', sans-serif;
-  line-height: 1.8;
-  font-size: 1.05rem;
 }
 
 main {
-  width: 100%;
   max-width: 650px;
   margin: auto;
-  padding: 30px 20px 60px;
+  padding: 35px 20px 60px;
 }
 
 .page {
@@ -52,8 +38,22 @@ main {
 }
 
 @keyframes aparecer {
-  from { opacity: 0; transform: translateY(12px); }
+  from { opacity: 0; transform: translateY(15px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 {
+  font-family: 'Bodoni Moda', serif;
+  color: #f2d8ff;
+  font-weight: 800;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.9rem; }
+
+p {
+  line-height: 1.9;
+  font-size: 15px;
 }
 
 .decoracao {
@@ -100,7 +100,6 @@ button:hover {
 .legenda {
   font-family: 'Bodoni Moda', serif;
   font-weight: 600;
-  font-size: 16px;
   color: #f0d8ff;
   margin-top: 12px;
 }
@@ -130,9 +129,151 @@ button:hover {
 .envelope {
   font-size: 90px;
   margin: 25px;
+  cursor: pointer;
 }
 
 .pequeno {
   font-size: 13px;
   color: #d9bce9;
 }
+
+</style>
+</head>
+
+<body>
+<main>
+
+<section class="page active" id="pagina1">
+  <div class="decoracao">✧ ♡ ✧</div>
+  <h1>Um pedacinho de nós</h1>
+  <p>Uma pequena surpresa de Natal para uma pessoa muito especial.</p>
+  <p>Feito com muito carinho, especialmente para você. 💜</p>
+  <div class="decoracao">❄ ♡ ❄</div>
+  <button onclick="irPara(2)">Abrir minha surpresa</button>
+</section>
+
+<section class="page" id="pagina2">
+  <div class="decoracao">✧ ♡ ✧</div>
+  <h2>Oii, meu amor!</h2>
+  <p>
+    Já que não vamos passar o Natal juntinhos,
+    eu resolvi fazer uma coisinha diferente para você.
+  </p>
+  <p>
+    Não é nada enorme, mas foi feito pensando em você
+    e em tudo que eu queria te dizer.
+  </p>
+  <p>Espero que goste, bb. 💜</p>
+  <button onclick="irPara(3)">Continuar ♡</button>
+</section>
+
+<section class="page" id="pagina3">
+  <div class="decoracao">✧ ♡ ✧</div>
+  <h2>Um registro nosso</h2>
+
+  <div class="foto">
+    <img src="foto.jpg" alt="Nossa primeira foto juntos">
+  </div>
+
+  <p class="legenda">
+    Minha foto favorita, porque foi aqui que ficou guardado um pedacinho da gente. 💜
+  </p>
+
+  <button onclick="irPara(4)">Tem mais uma coisa...</button>
+</section>
+
+<section class="page" id="pagina4">
+  <div class="decoracao">✧ ♡ ✧</div>
+  <h2>Uma cartinha para você</h2>
+  <p>Tem algumas coisas que eu queria te falar...</p>
+  <div class="envelope" onclick="irPara(5)">💌</div>
+  <button onclick="irPara(5)">Abrir cartinha</button>
+</section>
+
+<section class="page" id="pagina5">
+  <h2>Para o meu amor ♡</h2>
+
+  <div class="carta">
+    <p>oiiieieee meu amooor!!</p>
+
+    <p>
+      Primeiro de tudo, feliz Natal, meu amor!! 💜
+      Eu queria muito que a gente pudesse passar
+      essa data juntinhos, mas já que não vai dar,
+      resolvi fazer isso aqui para você ter um pedacinho
+      meu mesmo de longe.
+    </p>
+
+    <p>
+      Capaz que você nem tenha noção do quanto consegue
+      deixar meus dias melhores só sendo você.
+      Eu sou capaz de ficar toda boba com uma mensagem sua,
+      olha que absurdo KKKKK.
+    </p>
+
+    <p>
+      E tipo, eu gosto muito de ter você na minha vida.
+      Gosto das nossas conversas, das nossas brincadeiras
+      e até das suas dramáticas, porque você consegue ser
+      mais dramático que meu pug gordo KKKKKKK.
+    </p>
+
+    <p>
+      Às vezes eu nem sei explicar direito o que eu sinto,
+      mas sei que você é muito importante para mim.
+      Quero que você saiba que eu gosto de você demais,
+      meu amor, e que sou muito feliz por ter você.
+    </p>
+
+    <p>
+      Espero que esse seja só mais um de muitos Natais
+      em que a gente possa lembrar um do outro e criar
+      várias coisinhas nossas.
+    </p>
+
+    <p>
+      Enfim, não vou ficar escrevendo um livro aqui
+      (apesar de que você merece KKKKK).
+      Eu te amo muito, bb. Feliz Natal!! 💜
+    </p>
+
+    <p class="assinatura">
+      com amor, sua menina. ♡
+    </p>
+  </div>
+
+  <button onclick="irPara(6)">Mais uma coisinha...</button>
+</section>
+
+<section class="page" id="pagina6">
+  <div class="decoracao">✧ ♡ ✧</div>
+  <h1>Você é meu pedacinho favorito. 💜</h1>
+  <p>
+    Que seu Natal seja lindo, meu amor.
+    Mesmo de longe, espero que você sinta todo
+    o carinho que coloquei nessa surpresa.
+  </p>
+  <div class="decoracao">❄ ♡ ❄</div>
+  <p class="pequeno">Feito especialmente para você.</p>
+  <p>Eu te amo! ♡</p>
+</section>
+
+</main>
+
+<script>
+function irPara(numero) {
+  document.querySelectorAll('.page').forEach(function(pagina) {
+    pagina.classList.remove('active');
+  });
+
+  document.getElementById('pagina' + numero).classList.add('active');
+
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+</body>
+</html>
